@@ -1,0 +1,50 @@
+.ai-open,.ai-actions button,.ai-bar button{border:0;border-radius:7px;padding:7px 14px;font-size:14px;font-weight:600;line-height:1.55}
+.ai-open{background:#c9f6ed;color:#064d4e;margin:3px 12px;white-space:nowrap}
+.ai-panel,.ai-settings{font:14px/1.65 "Microsoft YaHei UI",sans-serif;color:#192f42}
+.ai-panel{position:fixed;z-index:1032;top:56px;right:0;bottom:0;width:min(464px,100vw);background:white;box-shadow:-6px 4px 24px #10284126;display:flex;flex-direction:column}
+.ai-scroll{overflow:auto;flex:1;padding:22px 24px}
+.ai-bar,.ai-actions{display:flex;gap:8px;align-items:center}
+.ai-bar{background:#f1f5f8;padding:9px 16px}
+.ai-bar button{background:transparent;color:#546575}
+.ai-bar button[aria-pressed=true]{background:white;color:#096666}
+.ai-bar button:last-child{margin-left:auto;font-size:20px;line-height:1}
+.ai-bottom{border-top:1px solid #dee6ed;padding:12px 20px}
+.ai-actions button{color:#115060;background:#eef4f8;flex:1;white-space:nowrap}
+.ai-actions button:first-child{background:#096665;color:white}
+.ai-actions button:disabled{opacity:.48}
+.ai-actions button:hover,.ai-open:hover{filter:brightness(.94)}
+.ai-settings{padding:16px 24px;border:1px solid #dfebed;margin:24px 0;border-radius:12px;background:white;max-width:720px}
+.ai-panel .ai-settings{margin:0;padding:0;border:none}
+.ai-settings label{display:flex;align-items:center;justify-content:space-between;margin:12px 0;gap:8px}
+.ai-settings input:not([type=checkbox]),.ai-settings select{width:62%;border:1px solid #c9d6df;border-radius:7px;padding:6px;min-width:0;background:white}
+.ai-settings input[type=checkbox]{width:18px;height:18px;accent-color:#096665}
+.ai-settings summary{color:#086865;margin:18px 0}
+.ai-settings p,.ai-file,.flight-report footer,.flight-report small{color:#5b7282;font-size:12px;overflow-wrap:anywhere}
+.ai-settings h3,.ai-empty h3{font-size:18px;font-weight:700}
+.ai-panel [role=status]:not(:empty),.ai-settings [role=status]:not(:empty){padding:8px 0;color:#096665}
+.ai-kicker{letter-spacing:1px;font-size:11px;color:#107169;font-weight:bold}
+.flight-report h2{font-size:24px;margin:6px 0;font-weight:700}
+.ai-lead{background:#e9f7f4;padding:13px;border-left:3px solid #159388;margin:16px 0}
+.flight-report table{width:100%;font-variant-numeric:tabular-nums;font-size:13px}
+.flight-report td,.flight-report th{text-align:right;border-bottom:1px solid #e2eaef;padding:6px 3px}
+.flight-report td:first-child,.flight-report th:first-child{text-align:left}
+.flight-report small{display:block;max-width:150px;font-size:11px}
+.flight-report h3{font-weight:bold;font-size:16px;margin:20px 0 8px;color:#086465;break-after:avoid}
+.flight-report p{white-space:pre-line;margin:5px 0;overflow-wrap:anywhere}
+.flight-report footer{margin-top:20px;border-top:1px solid #dce5eb;padding-top:12px}
+.ai-provider{border-block:1px solid #dfebed;padding:12px 0}
+.ai-warning{background:#fff5de;color:#714811;font-size:12px;padding:10px;border-radius:6px}
+.ai-interpretation{border-left:3px solid #16897e;padding-left:14px}
+@media print{
+ .flight-report section.ai-interpretation{break-inside:auto}
+ .ai-interpretation p{orphans:3;widows:3}
+ @page{margin:15mm}
+ body > :not(.ai-panel),.ai-panel > :not(.ai-scroll),.ai-scroll > :not(.flight-report){display:none!important}
+ html,body,.ai-panel,.ai-scroll{display:block!important;position:static!important;width:auto!important;height:auto!important;overflow:visible!important;background:white!important;box-shadow:none!important;padding:0!important;margin:0!important}
+ .flight-report{font:10pt/1.45 "Microsoft YaHei",sans-serif}
+ .flight-report td,.flight-report th{padding:3px}
+ .flight-report small{display:inline;margin-left:8px}
+ .flight-report tr,.flight-report section{break-inside:avoid}
+ .flight-report h3{margin:12px 0 4px;font-size:12pt}
+ .flight-report p{margin:3px 0}
+}

@@ -1,0 +1,20 @@
+stages:
+  - build
+  - test
+
+build:
+  stage: build
+  image: registry.gitlab.com/tilak.io/tiplotci
+  before_script:
+    - mv /docker_tiplot/* .
+    - CI= yarn install
+    - CI= pip install -r api/requirement.txt
+  script:
+    - CI= yarn build:api
+    - CI= yarn build:electron
+  artifacts:
+    paths:
+      - dist/*.AppImage
+  only:
+    - main
+    - tag
