@@ -1,12 +1,16 @@
 # TiPlot AI · 无人机飞行日志复盘工具
 
+针对无人机企业飞行复盘中需要逐项核对曲线和整理报告的需求，我在开源 TiPlot 上增加了 CSV 清洗、异常筛查和报告导出。
+
 在同一个窗口查看飞行曲线和中文报告。导入 CSV 后，程序计算各指标的极值和发生时间，筛出本次记录中少见的数据组合。用户可以对照曲线复核，也可以选择调用第三方模型生成中文解读。
 
 **Windows x64 · Electron · React · Plotly.js · Three.js · Python · Flask · Pandas · NumPy**
 
-[新手指南](RADEME.md) · [模拟日志](examples/demo-synthetic.csv) · [报告示例](examples/demo-report.md) · [测试记录](TEST_REPORT.md) · [上游项目](https://github.com/tilak-io/tiplot)
+[新手指南](USER_GUIDE.md) · [模拟日志](examples/demo-synthetic.csv) · [报告示例](examples/demo-report.md) · [测试记录](TEST_REPORT.md) · [上游项目](https://github.com/tilak-io/tiplot)
 
 ![模拟日志的姿态、电压、电流曲线与本机分析报告](docs/flight-review.png)
+
+**首次体验**　浏览器中可以直接打开上方的模拟日志和报告示例。使用桌面端请先按下方「本地复现」构建 Windows 绿色版，再按新手指南操作。
 
 ## 试着复核第 24 秒
 
